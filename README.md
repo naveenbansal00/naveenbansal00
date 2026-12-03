@@ -36,7 +36,7 @@ Second-hand buying and selling for Thapar students, with verified accounts, purc
 
 **Java 17 · Spring Boot · Spring Security · Thymeleaf · JPA · MySQL / H2 · Docker**
 
-[Explore the repository ↗](https://github.com/naveenbansal00/uniswap) &nbsp; · &nbsp; [Try the marketplace ↗](https://uniswap-campus.onrender.com/)
+[Explore the repository ↗](https://github.com/naveenbansal00/uniswap) &nbsp; · &nbsp; [Try the marketplace ↗](https://uniswap-campus.onrender.com/) <sub>(Render may need a moment to wake.)</sub>
 
 ### 02 / Student Dropout Prediction — evidence behind the prediction
 
@@ -63,21 +63,21 @@ A dashboard prototype that turns a **simulated** AI-agent event stream into a pl
 
 A retail inventory project covering products, suppliers, branches, sales, and stock transfers. The browser demo runs SQLite through sql.js; the separate MySQL script demonstrates stored procedures, triggers, views, and transactions.
 
-**JavaScript · HTML · CSS · SQL · sql.js / SQLite · MySQL**  
-[Repository ↗](https://github.com/naveenbansal00/smart-inventory) · [Live demo ↗](https://smart-inventory-gray.vercel.app/)
+**JavaScript · HTML · CSS · SQL · sql.js / SQLite · MySQL**<br>
+[Repository ↗](https://github.com/naveenbansal00/smart-inventory)
 
 ### Password Strength Predictor
 
 A Streamlit app using TF-IDF features and a trained classifier to label example passwords as weak, medium, or strong, with a notebook and saved prediction artifacts.
 
-**Python · scikit-learn · TF-IDF · Streamlit**  
+**Python · scikit-learn · TF-IDF · Streamlit**<br>
 [Repository ↗](https://github.com/naveenbansal00/Password-Strength-Predictor)
 
 ### Loan Approval Risk Analysis
 
 A notebook exploring preprocessing, feature engineering, classification, model evaluation, and feature importance on loan-application data.
 
-**Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter**  
+**Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter**<br>
 [Repository ↗](https://github.com/naveenbansal00/loan-approval-risk-analysis)
 
 </details>
@@ -135,5 +135,5 @@ Technologies used across the projects above. The icons describe my project exper
 
 ---
 
-**Let's talk about software, data, or a project worth building.**  
+**Let's talk about software, data, or a project worth building.**<br>
 [nbansal3_be24@thapar.edu](mailto:nbansal3_be24@thapar.edu) · [Browse all repositories](https://github.com/naveenbansal00?tab=repositories)
