@@ -2,117 +2,85 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="1200" alt="Naveen Kumar Bansal. From idea. To working software. Web applications, machine learning, and databases.">
+  <img src="assets/header-light.svg" width="1200" alt="Naveen Kumar Bansal. Computer Engineering at TIET, software development, and applied machine learning.">
 </picture>
 
 <p align="center">
-  <a href="#selected-work">Selected work</a> &nbsp; / &nbsp;
-  <a href="#toolbox">Toolbox</a> &nbsp; / &nbsp;
-  <a href="#github-activity">Activity</a> &nbsp; / &nbsp;
-  <a href="mailto:nbansal3_be24@thapar.edu">Get in touch ↗</a>
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#technologies">Technologies</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="mailto:nbansal3_be24@thapar.edu">Contact</a>
 </p>
 
-# Hi, I'm Naveen.
+I’m a Computer Engineering student at **Thapar Institute of Engineering and Technology** in Patiala. I build web applications with Java and TypeScript and use Python to develop and evaluate machine learning models.
 
-I'm a **Computer Engineering student at Thapar Institute of Engineering and Technology**, based in Patiala, India. I build web applications and explore machine learning through practical projects—from a campus marketplace to student-outcome prediction.
+## Featured projects
 
-My work brings together **Java and Spring Boot**, **TypeScript and React**, and **Python for data and ML**. I care about the parts that make a project useful beyond a screenshot: clear workflows, understandable interfaces, testing, and honest evaluation.
+### UniSwap
 
-<p>
-  <a href="https://github.com/naveenbansal00?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_code-122B33?style=flat-square&amp;logo=github&amp;logoColor=white" alt="Explore my repositories"></a>
-  <a href="mailto:nbansal3_be24@thapar.edu"><img src="https://img.shields.io/badge/Email_me-267C68?style=flat-square&amp;logo=maildotru&amp;logoColor=white" alt="Email Naveen at nbansal3_be24@thapar.edu"></a>
-</p>
+A **campus marketplace for Thapar students** to buy and sell secondhand items. It handles verified accounts, purchase requests, and trade history. When a seller accepts a request, a database transaction locks the listing to prevent competing purchases.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/signal-static.svg">
-  <img src="assets/signal.gif" width="1000" height="5" alt="">
-</picture>
+**Java · Spring Boot · Thymeleaf · MySQL · Docker**
 
-## Selected work
+[Source code](https://github.com/naveenbansal00/uniswap) · [Live marketplace](https://uniswap-campus.onrender.com/)
 
-### 01 / UniSwap — a marketplace for campus life
+<a href="https://github.com/naveenbansal00/uniswap#screenshots">
+  <img src="assets/projects/uniswap-checkout.jpg" width="740" alt="UniSwap's purchase request screen with a cart and order details.">
+</a>
 
-Second-hand buying and selling for Thapar students, with verified accounts, purchase requests, trade history, and moderation. The Java service handles request acceptance in a transaction with a row lock to prevent competing purchases of the same item.
+### Student Dropout Prediction
 
-**Java 17 · Spring Boot · Spring Security · Thymeleaf · JPA · MySQL / H2 · Docker**
+A team research project comparing student outcome predictions at **admission, after semester one, and after semester two**. The repository includes fixed data splits, saved models, and evaluation scripts. The separate Dropout/Graduate model recorded **92.01% exploratory accuracy** on previously used evaluation records.
 
-[Explore the repository ↗](https://github.com/naveenbansal00/uniswap) &nbsp; · &nbsp; [Try the marketplace ↗](https://uniswap-campus.onrender.com/) <sub>(Render may need a moment to wake.)</sub>
+**Python · scikit-learn · CatBoost · XGBoost · TabICL**
 
-### 02 / Student Dropout Prediction — evidence behind the prediction
+[Source code](https://github.com/naveenbansal00/student-dropout-prediction) · [Live prediction demo](https://student-dropout-prediction-nine.vercel.app/) · [Research notes](https://github.com/naveenbansal00/student-dropout-prediction/blob/main/docs/RESEARCH.md)
 
-An ML research project comparing student outcomes at admission, after semester one, and after semester two, plus a separate Dropout/Graduate task. Includes saved ensembles, fixed partitions, feature engineering, experiment records, and evaluation checks.
+### Agent Audit Trail
 
-**Python · scikit-learn · XGBoost · CatBoost · Explainable Boosting · TabICL**
+A dashboard that translates a **simulated AI agent’s activity** into a timeline reviewers can filter, annotate, pause, and export. It includes unit tests and browser tests.
 
-The retained binary ensemble recorded **92.01% historical evaluation accuracy**. These records had prior project exposure, so the result is exploratory. Full results and limitations are documented in the repository.
+**TypeScript · Next.js · React · Tailwind CSS · Zustand**
 
-[Explore the repository ↗](https://github.com/naveenbansal00/student-dropout-prediction) &nbsp; · &nbsp; [Try the prediction demo ↗](https://student-dropout-prediction-nine.vercel.app/)
-
-### 03 / Agent Audit Trail — making agent activity understandable
-
-A dashboard prototype that turns a **simulated** AI-agent event stream into a plain-language timeline. Includes filtering, pause/resume, a kill switch, review flags, comments, and JSON/Markdown exports, with unit and browser tests.
-
-**TypeScript · Next.js · React · Tailwind CSS · Zustand · Vitest · Playwright**
-
-[Explore the repository ↗](https://github.com/naveenbansal00/agent-audit-trail) &nbsp; · &nbsp; [Try the dashboard ↗](https://agent-audit-trail-gamma.vercel.app/)
+[Source code](https://github.com/naveenbansal00/agent-audit-trail) · [Live dashboard](https://agent-audit-trail-gamma.vercel.app/)
 
 <details>
-<summary><strong>More projects / databases, text features, and data analysis</strong></summary>
+<summary><strong>More projects</strong></summary>
 
-### Smart Inventory
-
-A retail inventory project covering products, suppliers, branches, sales, and stock transfers. The browser demo runs SQLite through sql.js; the separate MySQL script demonstrates stored procedures, triggers, views, and transactions.
-
-**JavaScript · HTML · CSS · SQL · sql.js / SQLite · MySQL**<br>
-[Repository ↗](https://github.com/naveenbansal00/smart-inventory)
-
-### Password Strength Predictor
-
-A Streamlit app using TF-IDF features and a trained classifier to label example passwords as weak, medium, or strong, with a notebook and saved prediction artifacts.
-
-**Python · scikit-learn · TF-IDF · Streamlit**<br>
-[Repository ↗](https://github.com/naveenbansal00/Password-Strength-Predictor)
-
-### Loan Approval Risk Analysis
-
-A notebook exploring preprocessing, feature engineering, classification, model evaluation, and feature importance on loan-application data.
-
-**Python · pandas · NumPy · scikit-learn · Matplotlib · Jupyter**<br>
-[Repository ↗](https://github.com/naveenbansal00/loan-approval-risk-analysis)
+- **Smart Inventory** — Retail inventory and stock transfers using browser-based SQLite, alongside MySQL procedures, triggers, and views. [Repository](https://github.com/naveenbansal00/smart-inventory)
+- **Password Strength Predictor** — A Streamlit app that classifies example passwords using TF-IDF and scikit-learn. [Repository](https://github.com/naveenbansal00/Password-Strength-Predictor)
+- **Loan Approval Risk Analysis** — A notebook covering feature engineering, classification, and model evaluation. [Repository](https://github.com/naveenbansal00/loan-approval-risk-analysis)
 
 </details>
 
-## Toolbox
+## Technologies
 
-Technologies used across the projects above. The icons describe my project experience, rather than proficiency scores.
-
-**Languages & data**
+**Java, Spring, and databases**
 
 <p>
-  <img src="assets/icons/java.svg" width="38" height="38" alt="Java" title="Java"> &nbsp;
-  <img src="assets/icons/python.svg" width="38" height="38" alt="Python" title="Python"> &nbsp;
-  <img src="assets/icons/typescript.svg" width="38" height="38" alt="TypeScript" title="TypeScript"> &nbsp;
-  <img src="assets/icons/javascript.svg" width="38" height="38" alt="JavaScript" title="JavaScript"> &nbsp;
-  <img src="assets/icons/mysql.svg" width="38" height="38" alt="MySQL" title="MySQL">
+  <img src="assets/icons/java.svg" width="42" height="42" alt="Java" title="Java">
+  <img src="assets/icons/spring.svg" width="42" height="42" alt="Spring" title="Spring">
+  <img src="assets/icons/mysql.svg" width="42" height="42" alt="MySQL" title="MySQL">
+  <img src="assets/icons/docker.svg" width="42" height="42" alt="Docker" title="Docker">
 </p>
 
-**Applications**
+**Web interfaces**
 
 <p>
-  <img src="assets/icons/spring.svg" width="38" height="38" alt="Spring" title="Spring"> &nbsp;
-  <img src="assets/icons/react.svg" width="38" height="38" alt="React" title="React"> &nbsp;
-  <img src="assets/icons/nextjs.svg" width="38" height="38" alt="Next.js" title="Next.js"> &nbsp;
-  <img src="assets/icons/tailwindcss.svg" width="38" height="38" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/icons/typescript.svg" width="42" height="42" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/javascript.svg" width="42" height="42" alt="JavaScript" title="JavaScript">
+  <img src="assets/icons/react.svg" width="42" height="42" alt="React" title="React">
+  <img src="assets/icons/nextjs.svg" width="42" height="42" alt="Next.js" title="Next.js">
+  <img src="assets/icons/tailwindcss.svg" width="42" height="42" alt="Tailwind CSS" title="Tailwind CSS">
 </p>
 
-**ML & delivery**
+**Machine learning and data**
 
 <p>
-  <img src="assets/icons/scikitlearn.svg" width="38" height="38" alt="scikit-learn" title="scikit-learn"> &nbsp;
-  <img src="assets/icons/pandas.svg" width="38" height="38" alt="pandas" title="pandas"> &nbsp;
-  <img src="assets/icons/numpy.svg" width="38" height="38" alt="NumPy" title="NumPy"> &nbsp;
-  <img src="assets/icons/git.svg" width="38" height="38" alt="Git" title="Git"> &nbsp;
-  <img src="assets/icons/docker.svg" width="38" height="38" alt="Docker" title="Docker">
+  <img src="assets/icons/python.svg" width="42" height="42" alt="Python" title="Python">
+  <img src="assets/icons/scikitlearn.svg" width="42" height="42" alt="scikit-learn" title="scikit-learn">
+  <img src="assets/icons/pandas.svg" width="42" height="42" alt="pandas" title="pandas">
+  <img src="assets/icons/numpy.svg" width="42" height="42" alt="NumPy" title="NumPy">
 </p>
 
 ## GitHub activity
@@ -131,9 +99,8 @@ Technologies used across the projects above. The icons describe my project exper
   <img src="assets/languages-light.svg" width="1000" alt="Language distribution by public repository source bytes, excluding notebook files and forks. This is not a proficiency rating.">
 </picture>
 
-<sub>Generated from GitHub data by this repository's daily workflow. Language mix excludes notebook files and forks. Streaks are measured within the displayed calendar window. [View source data](assets/public-activity.json) · [How the graphics work](scripts/update_activity.py)</sub>
+<sub>Updated daily from GitHub. Language shares are based on bytes in public repositories, excluding notebooks and forks. [Source data](assets/public-activity.json)</sub>
 
----
+## Contact
 
-**Let's talk about software, data, or a project worth building.**<br>
-[nbansal3_be24@thapar.edu](mailto:nbansal3_be24@thapar.edu) · [Browse all repositories](https://github.com/naveenbansal00?tab=repositories)
+[Email me](mailto:nbansal3_be24@thapar.edu) · [Browse all repositories](https://github.com/naveenbansal00?tab=repositories)

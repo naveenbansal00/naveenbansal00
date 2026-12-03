@@ -1,1 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc"><title id="title">Naveen Kumar Bansal — software and machine learning</title><desc id="desc">Personal project portfolio. Engineering useful software from idea to evidence.</desc><defs><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#253B49" stroke-width=".7"/></pattern><linearGradient id="accent"><stop stop-color="#3ABF9A"/><stop offset="1" stop-color="#77AFD8"/></linearGradient></defs><rect width="1200" height="400" rx="20" fill="#0D1825"/><rect x="700" width="500" height="400" fill="url(#grid)"/><path d="M0 0H1200" stroke="url(#accent)" stroke-width="7"/><g font-family="Arial,Helvetica,sans-serif"><text x="54" y="62" fill="#A1B8BB" font-size="15" letter-spacing="3">NAVEEN KUMAR BANSAL</text><text x="50" y="142" fill="#F2F5EF" font-size="59" font-weight="700" letter-spacing="-2">From idea.</text><text x="50" y="210" fill="#F2F5EF" font-size="59" font-weight="700" letter-spacing="-2">To working software.</text><text x="54" y="264" fill="#A1B8BB" font-size="21">Web applications · Machine learning · Databases</text><path d="M54 300H570" stroke="#253B49"/><text x="54" y="343" fill="#A1B8BB" font-size="15" letter-spacing="1">COMPUTER ENGINEERING / THAPAR INSTITUTE</text></g><g fill="none" stroke="#253B49" stroke-width="2"><rect x="824" y="100" width="250" height="200" rx="20"/><path d="M854 150H1044M854 200H1044M854 250H1044M884 130V270M944 130V270M1004 130V270"/><path d="M750 200H824M1074 200H1140M944 55V100M944 300V350"/></g><g stroke="url(#accent)" stroke-width="4" fill="#0D1825"><path d="M854 250L914 200L974 225L1044 150" fill="none"/><circle cx="854" cy="250" r="7"/><circle cx="914" cy="200" r="7"/><circle cx="974" cy="225" r="7"/><circle cx="1044" cy="150" r="7"/></g><rect x="750" y="192" width="16" height="16" rx="4" fill="#3ABF9A"/><rect x="1132" y="192" width="16" height="16" rx="4" fill="#77AFD8"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="322" viewBox="0 0 1200 322" role="img" aria-labelledby="title">
+<title id="title">Naveen Kumar Bansal · Software development and applied machine learning</title>
+<style>@media (prefers-reduced-motion: no-preference) { .mark { animation: appear 700ms ease-out both; } } @keyframes appear { from { opacity: .55; } to { opacity: 1; } }</style>
+<rect x="1" y="1" width="1198" height="320" rx="17" fill="#151F30" stroke="#344057" stroke-width="2"/>
+<path d="M55 26H1145" stroke="#344057"/><path d="M55 26h65" stroke="#F1A187" stroke-width="4" stroke-linecap="round"/>
+<g class="mark" transform="translate(882 61)"><rect x="-24" y="-11" width="278" height="221" fill="#1A2840" rx="17"/>
+<path d="M-3 33H234M-3 78H234M-3 123H234M-3 168H234M27 9V191M71 9V191M115 9V191M159 9V191M203 9V191" fill="none" stroke="#344057"/>
+<path d="M16 160V43L105 160V43 M142 43H181C224 43 224 100 183 100H142 M142 43V160H185C232 160 232 100 185 100" fill="none" stroke="#87ACFF" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="105" cy="43" r="7" fill="#F1A187"/><circle cx="16" cy="160" r="7" fill="#F1A187"/><circle cx="142" cy="100" r="7" fill="#F1A187"/>
+</g>
+<g fill="#F8F4E9" font-family="Arial, Helvetica, sans-serif">
+<text x="55" y="67" font-size="17" font-weight="700" letter-spacing="2.3" fill="#87ACFF">COMPUTER ENGINEERING · TIET</text>
+<text x="52" y="157" font-size="68" font-weight="700" letter-spacing="-2.8">Naveen Kumar Bansal</text>
+<text x="55" y="219" font-size="26" fill="#BCC7D8">Software development &amp; applied machine learning</text>
+<text x="55" y="262" font-size="19" fill="#BCC7D8">Java · TypeScript · Python</text>
+</g>
+</svg>

@@ -5,7 +5,8 @@ This repository powers the GitHub profile for **naveenbansal00**.
 - Edit `README.md` to update the introduction or projects. Link only verified public work.
 - Banners have separate light and dark SVGs. Their colors are designed for both GitHub themes.
 - Project content uses a single column so text and links remain readable on small screens.
-- The decorative animation has a static alternative for reduced-motion preferences. It conveys no essential information.
+- The banner monogram fades in once when motion is allowed. The desktop and compact artwork are static when reduced motion is enabled.
+- The UniSwap preview uses the [example purchase request screenshot](https://github.com/naveenbansal00/uniswap/blob/main/docs/screenshots/uniswap-checkout.jpg) from the project repository.
 - Technology icons are stored locally with Devicon attribution in `assets/icons/`.
 - `scripts/update_activity.py` uses GitHub's contribution calendar and public, non-fork repository language counts. No private repository names or credentials are stored.
 - Language percentages are based on source bytes, excluding Jupyter Notebook files. They are not skill scores.
