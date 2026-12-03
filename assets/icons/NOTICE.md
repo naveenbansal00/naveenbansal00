@@ -1,0 +1,1 @@
+Technology icons from [Devicon v2.17.0](https://github.com/devicons/devicon/tree/v2.17.0), under the included MIT license. Brand marks belong to their respective owners. Icons identify technologies used in the linked projects; they do not imply endorsement.
