@@ -22,7 +22,7 @@ A **campus marketplace for Thapar students** to buy and sell secondhand items. I
 
 **Java · Spring Boot · Thymeleaf · MySQL · Docker**
 
-[Source code](https://github.com/naveenbansal00/uniswap) · [Live marketplace](https://uniswap-campus.onrender.com/)
+[Source code](https://github.com/naveenbansal00/uniswap) · [Live marketplace](https://uniswap-campus.onrender.com/) <sub>(May take a minute to start.)</sub>
 
 <a href="https://github.com/naveenbansal00/uniswap#screenshots">
   <img src="assets/projects/uniswap-checkout.jpg" width="740" alt="UniSwap's purchase request screen with a cart and order details.">
